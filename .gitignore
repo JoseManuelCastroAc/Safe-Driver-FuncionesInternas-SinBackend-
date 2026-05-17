@@ -1,0 +1,41 @@
+# Cache de Flutter y dependencias
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Archivos de configuración de VS Code (Opcional, pero se suele excluir lo local)
+.history/
+.vscode/launch.json
+.vscode/tasks.json
+
+# Archivos generados por el sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración específica de plataformas (mantenemos los archivos de despliegue visual limpios)
+android/**/generated/
+android/.gradle/
+android/app/src/main/res/drawable-*/
+ios/.symlinks/
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/app.flx
+linux/flutter/
+macos/Flutter/ephemeral/
+windows/flutter/
+
+# Web temporal
+.web_plugins/
+
+# Archivos de firmas y secretos (¡Nunca los subas por seguridad!)
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+*.secret
+.env*
